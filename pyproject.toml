@@ -7,10 +7,18 @@ authors = [{ name = "Bo Yuan", email = "by2419@columbia.edu" }]
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "duckdb>=2.0.1",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]
 
 [dependency-groups]
 dev = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
     "pytest>=9.0",
     "pytest-cov>=7.1",
 ]
